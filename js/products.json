@@ -1,0 +1,164 @@
+[
+    {
+        "id": 1,
+        "title": "Barberton Daisy",
+        "slug": "barberton-daisy",
+        "price": 119,
+        "oldPrice": null,
+        "discount": 0,
+        "rating": 4.8,
+        "reviews": 19,
+        "stock": 58,
+        "status": true,
+        "category": "Terrariums",
+        "thumbnail": "images/plants/plant-1.png",
+        "images": [
+            "images/plants/plant-1.png",
+            "images/plants/plant-2.png",
+            "images/plants/plant-3.png",
+            "images/plants/plant-4.png"
+        ],
+        "description": "Decorative geometric terrarium with succulent plants.",
+        "tags": [
+            "terrarium",
+            "succulent",
+            "indoor"
+        ],
+        "featured": true
+    },
+    {
+        "id": 2,
+        "title": "Angel Wing Begonia",
+        "slug": "angel-wing-begonia",
+        "price": 169,
+        "oldPrice": null,
+        "discount": 0,
+        "rating": 4.7,
+        "reviews": 24,
+        "stock": 34,
+        "status": true,
+        "category": "House Plants",
+        "thumbnail": "images/plants/plant-2.png",
+        "images": [
+            "images/plants/plant-2.png",
+            "images/plants/plant-1.png",
+            "images/plants/plant-3.png",
+            "images/plants/plant-4.png"
+        ],
+        "description": "Popular flowering indoor plant with large green leaves.",
+        "tags": [
+            "flowering",
+            "indoor",
+            "decor"
+        ],
+        "featured": true
+    },
+    {
+        "id": 3,
+        "title": "African Violet",
+        "slug": "african-violet",
+        "price": 199,
+        "oldPrice": 229,
+        "discount": 13,
+        "rating": 4.9,
+        "reviews": 31,
+        "stock": 42,
+        "status": true,
+        "category": "House Plants",
+        "thumbnail": "images/plants/plant-3.png",
+        "images": [
+            "images/plants/plant-3.png",
+            "images/plants/plant-1.png",
+            "images/plants/plant-2.png",
+            "images/plants/plant-4.png"
+        ],
+        "description": "Compact flowering plant ideal for desks and shelves.",
+        "tags": [
+            "flower",
+            "violet",
+            "indoor"
+        ],
+        "featured": true
+    },
+    {
+        "id": 4,
+        "title": "Beach Spider Lily",
+        "slug": "beach-spider-lily",
+        "price": 129,
+        "oldPrice": null,
+        "discount": 0,
+        "rating": 4.6,
+        "reviews": 15,
+        "stock": 27,
+        "status": true,
+        "category": "House Plants",
+        "thumbnail": "images/plants/plant-4.png",
+        "images": [
+            "images/plants/plant-4.png",
+            "images/plants/plant-1.png",
+            "images/plants/plant-2.png",
+            "images/plants/plant-3.png"
+        ],
+        "description": "Elegant tropical foliage plant with vibrant leaves.",
+        "tags": [
+            "tropical",
+            "green",
+            "home"
+        ],
+        "featured": false
+    },
+    {
+        "id": 5,
+        "title": "Blushing Bromeliad",
+        "slug": "blushing-bromeliad",
+        "price": 139,
+        "oldPrice": null,
+        "discount": 0,
+        "rating": 4.8,
+        "reviews": 22,
+        "stock": 19,
+        "status": true,
+        "category": "House Plants",
+        "thumbnail": "images/plants/plant-5.png",
+        "images": [
+            "images/plants/plant-5.png",
+            "images/plants/plant-1.png",
+            "images/plants/plant-2.png",
+            "images/plants/plant-3.png"
+        ],
+        "description": "Colorful bromeliad with decorative foliage.",
+        "tags": [
+            "bromeliad",
+            "decor",
+            "indoor"
+        ],
+        "featured": false
+    },
+    {
+        "id": 6,
+        "title": "Aluminum Plant",
+        "slug": "aluminum-plant",
+        "price": 179,
+        "oldPrice": null,
+        "discount": 0,
+        "rating": 4.7,
+        "reviews": 28,
+        "stock": 36,
+        "status": true,
+        "category": "Succulents",
+        "thumbnail": "images/plants/plant-6.png",
+        "images": [
+            "images/plants/plant-6.png",
+            "images/plants/plant-7.png",
+            "images/plants/plant-8.png",
+            "images/plants/plant-9.png"
+        ],
+        "description": "Low-maintenance succulent arrangement for modern interiors.",
+        "tags": [
+            "succulent",
+            "minimal",
+            "modern"
+        ],
+        "featured": false
+    }
+]
